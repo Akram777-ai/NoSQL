@@ -1,0 +1,15 @@
+{
+    "name": "student/php-code-analyzer",
+    "description": "Веб-анализатор PHP-кода с php -l и необязательным PHPStan",
+    "type": "project",
+    "require": {
+        "php": ">=8.1"
+    },
+    "require-dev": {
+        "phpstan/phpstan": "^2.1"
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {}
+    }
+}
